@@ -1,0 +1,13 @@
+name: ExEssentials
+version: '1.0-SNAPSHOT'
+main: com.exsl.exEssentials.ExEssentials
+api-version: '1.21'
+commands:
+  weather:
+    description: Change the weather of the player that sent the command.
+    usage: /weather <sun|rain|thundering>
+  gm:
+    description: Change user Game Mode.
+  creeper:
+  time:
+  vanish:
