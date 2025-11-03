@@ -1,6 +1,7 @@
 package com.exsl.exEssentials;
 
 import com.exsl.exEssentials.commands.GmCommand;
+import com.exsl.exEssentials.commands.PunishCommand;
 import com.exsl.exEssentials.learning.GunsProject;
 import com.exsl.exEssentials.learning.ThrowEggWithHoe;
 import com.exsl.exEssentials.commands.WeatherCommand;
@@ -29,6 +30,7 @@ public final class ExEssentials extends JavaPlugin implements Listener {
         getCommand("gm").setExecutor(new GmCommand());
         getCommand("weather").setExecutor(new WeatherCommand());
         getCommand("vanish").setExecutor(new WeatherCommand());
+        getCommand("punish").setExecutor(new PunishCommand());
 
         //Learning
 
