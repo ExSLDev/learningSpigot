@@ -31,14 +31,7 @@
 # ======================
 # Spigot/Minecraft runtime
 # ======================
-/server/logs/
-/server/world/
-/server/world_nether/
-/server/world_the_end/
-/server/plugins/
-/server/server.jar
-/server/usercache.json
-/server/ops.json
+/run/
 
 # ======================
 # OS / misc

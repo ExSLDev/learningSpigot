@@ -35,7 +35,7 @@ public final class ExEssentials extends JavaPlugin implements Listener {
         //Learning
 
         // Guns Project
-        //Bukkit.getPluginManager().registerEvents(new GunsProject(), this);
+        Bukkit.getPluginManager().registerEvents(new GunsProject(), this);
 
         // BULK
         //getCommand("creeper").setExecutor(new SpawnCreeperCommand());
