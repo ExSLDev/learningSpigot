@@ -1,4 +1,62 @@
-/run/*
-/build/*
-/.gradle/*
-/.idea/*
+# ======================
+# Java / build
+# ======================
+/target/
+/build/
+/out/
+/bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+/logs/
+!.mvn/wrapper/maven-wrapper.jar
+/assembly/
+
+# Gradle
+/.gradle/
+/build/
+
+# ======================
+# IDEs
+# ======================
+# IntelliJ
+/.idea/
+/*.iml
+/*.iws
+
+
+# ======================
+# Spigot/Minecraft runtime
+# ======================
+/server/logs/
+/server/world/
+/server/world_nether/
+/server/world_the_end/
+/server/plugins/
+/server/server.jar
+/server/usercache.json
+/server/ops.json
+
+# ======================
+# OS / misc
+# ======================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ======================
+# Logs, caches, temp
+# ======================
+*.log
+*.tmp
+*.cache
+
+# ======================
+# Node / frontend (si applicable)
+# ======================
+/node_modules/
+dist/
